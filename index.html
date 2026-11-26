@@ -293,8 +293,16 @@ kbd { font-family: var(--font-mono); font-size: 11px; background: var(--paper-2)
 .edu-logo { width: 64px; height: 64px; display: block; margin-right: -6px; }
 .edu-wordmark { font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -.02em; color: var(--ink); }
 .edu-app-title { margin: 0 0 0 14px; padding-left: 14px; border-left: 1px solid var(--line-2, #d9d3c7);
-  font-family: var(--font-display); font-weight: 600; font-size: 19px; letter-spacing: -.01em; line-height: 1.2;
+  font-family: var(--font-display); font-weight: 600; font-size: 38px; letter-spacing: -.02em; line-height: 1.1;
   color: var(--ink-2, #4a4540); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 0 1 auto; }
+/* Title steps down where the bar is too narrow for 38px (PL and EN measured).
+   At <=1000px the step nav drops its labels, so the title has room to grow again. */
+@media (max-width: 1737px) { .edu-app-title { font-size: 30px; } }
+@media (max-width: 1591px) { .edu-app-title { font-size: 24px; } }
+@media (max-width: 1481px) { .edu-app-title { font-size: 19px; } }
+@media (max-width: 1000px) { .edu-app-title { font-size: 30px; } }
+@media (max-width: 941px) { .edu-app-title { font-size: 24px; } }
+@media (max-width: 857px) { .edu-app-title { font-size: 19px; } }
 .spacer { flex: 1; margin: 0 -6px; }
 .sec-nav, .edu-header-inner > .edu-seg { flex: none; }
 .sec-nav { display: flex; gap: 1px; }
